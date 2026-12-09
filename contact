@@ -382,7 +382,13 @@ footer {
 
 <footer>
     <p>© 2026 Global Helping Hands. All rights reserved.</p>
-    <p>Together, We Change Lives.</p>
+    <p>Together, We Change Lives.</p><h3>Founder Contact</h3>
+<p><strong>Safaricom:</strong> +254 714 543 533</p>
+<p><strong>Airtel:</strong> +254 738 376 470</p>
+<p><strong>Email:</strong>
+<a href="mailto:salminmansur14@gmail.com">
+salminmansur14@gmail.com
+</a></p>
 </footer>
 
 </body>
