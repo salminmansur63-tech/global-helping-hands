@@ -4,9 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Global Helping Hands | Changing Lives</title>
-
 <meta name="description" content="Global Helping Hands brings people together to support communities through donations, volunteering and humanitarian projects.">
 
 <style>
@@ -62,9 +60,9 @@ nav a:hover {
 .hero {
     min-height: 480px;
     background:
-      linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
-      url("https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1600&q=80")
-      center/cover;
+    linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1600&q=80")
+    center/cover;
     color: white;
     display: flex;
     align-items: center;
@@ -118,7 +116,7 @@ section {
     margin: 0 auto 35px;
 }
 
-.about {
+.about, .gallery, .faq {
     background: #f5f8f6;
 }
 
@@ -144,10 +142,6 @@ section {
     height: 190px;
     object-fit: cover;
     border-radius: 6px;
-}
-
-.gallery {
-    background: #f5f8f6;
 }
 
 .gallery-grid {
@@ -200,10 +194,6 @@ section {
     box-shadow: 0 3px 12px rgba(0,0,0,.08);
 }
 
-.bank-details p {
-    margin: 10px 0;
-}
-
 form {
     max-width: 650px;
     margin: 25px auto;
@@ -213,9 +203,7 @@ form {
     box-shadow: 0 3px 12px rgba(0,0,0,.08);
 }
 
-form input,
-form select,
-form textarea {
+form input, form select, form textarea {
     width: 100%;
     padding: 13px;
     margin: 9px 0 16px;
@@ -236,10 +224,6 @@ form button {
 
 form button:hover {
     background: #08785b;
-}
-
-.faq {
-    background: #f5f8f6;
 }
 
 .faq-item {
@@ -337,26 +321,17 @@ footer a {
     <div class="cards">
         <div class="card">
             <h3>Our Mission</h3>
-            <p>
-                To support vulnerable people through kindness,
-                community support and meaningful humanitarian action.
-            </p>
+            <p>To support vulnerable people through kindness, community support and meaningful humanitarian action.</p>
         </div>
 
         <div class="card">
             <h3>Our Vision</h3>
-            <p>
-                A world where everyone has the opportunity to live
-                with dignity, hope and equal opportunities.
-            </p>
+            <p>A world where everyone has the opportunity to live with dignity, hope and equal opportunities.</p>
         </div>
 
         <div class="card">
             <h3>Our Values</h3>
-            <p>
-                Compassion, honesty, teamwork, respect,
-                transparency and service to humanity.
-            </p>
+            <p>Compassion, honesty, teamwork, respect, transparency and service to humanity.</p>
         </div>
     </div>
 </section>
@@ -364,45 +339,33 @@ footer a {
 <section id="projects">
     <h2 class="section-title">Our Projects</h2>
     <p class="section-intro">
-        We aim to make a positive difference through community-focused
-        activities and humanitarian support.
+        We aim to make a positive difference through community-focused activities and humanitarian support.
     </p>
 
     <div class="cards">
         <div class="card">
             <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=700&q=80" alt="Children receiving community support">
             <h3>Supporting Children</h3>
-            <p>
-                Helping children access basic needs, educational
-                opportunities and a brighter future.
-            </p>
+            <p>Helping children access basic needs, educational opportunities and a brighter future.</p>
         </div>
 
         <div class="card">
             <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=700&q=80" alt="Volunteers helping a community">
             <h3>Community Support</h3>
-            <p>
-                Bringing people together to assist families
-                and individuals facing difficult circumstances.
-            </p>
+            <p>Bringing people together to assist families and individuals facing difficult circumstances.</p>
         </div>
 
         <div class="card">
             <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=700&q=80" alt="Volunteers working together">
             <h3>Volunteer Activities</h3>
-            <p>
-                Encouraging people to give their time, skills
-                and energy to help others.
-            </p>
+            <p>Encouraging people to give their time, skills and energy to help others.</p>
         </div>
     </div>
 </section>
 
 <section class="gallery" id="gallery">
     <h2 class="section-title">Photo Gallery</h2>
-    <p class="section-intro">
-        Every helping hand can bring hope and create positive change.
-    </p>
+    <p class="section-intro">Every helping hand can bring hope and create positive change.</p>
 
     <div class="gallery-grid">
         <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=700&q=80" alt="Community volunteers">
@@ -414,22 +377,17 @@ footer a {
 
 <section class="impact">
     <h2 class="section-title">Making a Difference Together</h2>
-    <p>
-        Every donation, volunteer and act of kindness matters.
-        Join us in building stronger and more caring communities.
-    </p>
+    <p>Every donation, volunteer and act of kindness matters.</p>
 
     <div class="impact-grid">
         <div class="impact-item">
             <h3>Hope</h3>
             <p>Creating brighter futures</p>
         </div>
-
         <div class="impact-item">
             <h3>Care</h3>
             <p>Supporting those in need</p>
         </div>
-
         <div class="impact-item">
             <h3>Unity</h3>
             <p>Working together</p>
@@ -440,8 +398,8 @@ footer a {
 <section class="donation" id="donate">
     <h2 class="section-title">Support Our Mission</h2>
     <p class="section-intro">
-        Your contribution can help us support people and communities
-        in need. Every contribution makes a difference.
+        Your contribution can help us support people and communities in need.
+        Every contribution makes a difference.
     </p>
 
     <div class="cards">
@@ -449,12 +407,10 @@ footer a {
             <h3>KSh 500</h3>
             <p>Make a contribution towards community support.</p>
         </div>
-
         <div class="card">
             <h3>KSh 1,000</h3>
             <p>Help us reach more people in need.</p>
         </div>
-
         <div class="card">
             <h3>KSh 2,500</h3>
             <p>Give additional support to our humanitarian work.</p>
@@ -467,15 +423,11 @@ footer a {
         <p><strong>Account Name:</strong> G H H</p>
         <p><strong>Account Number:</strong> 0020004601</p>
         <p><strong>Branch:</strong> Kisumu, Kenya</p>
-        <p>
-            After making a transfer, please contact us
-            so that we can confirm your contribution.
-        </p>
+        <p>After making a transfer, please contact us by email so that we can confirm your contribution.</p>
     </div>
 
     <p class="section-intro">
-        International supporters are welcome to contact us
-        for information about making contributions from outside Kenya.
+        International supporters are welcome to contact us for information about making contributions from outside Kenya.
     </p>
 </section>
 
@@ -495,9 +447,6 @@ footer a {
 
         <label for="volunteer-email">Email Address</label>
         <input type="email" id="volunteer-email" name="Email" placeholder="Enter your email address" required>
-
-        <label for="volunteer-phone">Phone Number</label>
-        <input type="tel" id="volunteer-phone" name="Phone Number" placeholder="Enter your phone number" required>
 
         <label for="volunteer-interest">How would you like to help?</label>
         <select id="volunteer-interest" name="Volunteer Interest" required>
@@ -521,54 +470,28 @@ footer a {
 
     <div class="faq-item">
         <h3>How can I support Global Helping Hands?</h3>
-        <p>
-            You can support our mission through donations,
-            volunteering and sharing our work with others.
-        </p>
+        <p>You can support our mission through donations, volunteering and sharing our work with others.</p>
     </div>
 
     <div class="faq-item">
         <h3>Can I become a volunteer?</h3>
-        <p>
-            Yes. Complete the volunteer registration form
-            and our team can contact you.
-        </p>
+        <p>Yes. Complete the volunteer registration form and our team can contact you.</p>
     </div>
 
     <div class="faq-item">
         <h3>Can people outside Kenya contribute?</h3>
-        <p>
-            Yes. International supporters can contact us
-            for information about contribution arrangements.
-        </p>
+        <p>Yes. International supporters can contact us for information about contribution arrangements.</p>
     </div>
 
     <div class="faq-item">
         <h3>How can I contact the organisation?</h3>
-        <p>
-            You can reach us through the phone numbers
-            and email address provided below.
-        </p>
+        <p>You can reach us using the email address provided below.</p>
     </div>
 </section>
 
 <section class="contact" id="contact">
     <h2 class="section-title">Contact Us</h2>
-    <p>
-        Interested in volunteering, donating or partnering with us?
-        We would love to hear from you.
-    </p>
-
-    <p>
-        <strong>Safaricom:</strong>
-        <a href="tel:+254714543533">+254 714 543 533</a>
-    </p>
-
-    <p>
-        <strong>Airtel:</strong>
-        <a href="tel:+254738376470">+254 738 376 470</a>
-    </p>
-
+    <p>Interested in volunteering, donating or partnering with us? We would love to hear from you.</p>
     <p>
         <strong>Email:</strong>
         <a href="mailto:salminmansur14@gmail.com">salminmansur14@gmail.com</a>
