@@ -1,47 +1,115 @@
-
+ 
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Global Helping Hands</title>
+
+<title>Global Helping Hands | Changing Lives</title>
 
 <style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     color: #333;
+    line-height: 1.6;
 }
-<header>
-    <div class="logo">
-        <h1>Global Helping Hands</h1>
-        <p>Together, We Change Lives</p>
-    </div>
 
-    <p class="description">
-        Helping vulnerable communities through education,
-        healthcare, food, and shelter.
-    </p>
-</header>
-
+header {
     background: #064e3b;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 34px;
+}
+
+nav {
+    background: #043c2e;
     padding: 15px;
     text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
+
 nav a {
     color: white;
     text-decoration: none;
-    margin: 15px;
+    margin: 10px;
+    display: inline-block;
 }
+
+nav a:hover {
+    color: #a7f3d0;
+}
+
 .hero {
     background: #e6f4ef;
     text-align: center;
-    padding: 70px 20px;
+    padding: 85px 20px;
 }
+
+.hero h2 {
+    color: #064e3b;
+    font-size: 36px;
+}
+
 section {
-    padding: 40px 20px;
+    padding: 55px 20px;
     text-align: center;
 }
+
+section h2 {
+    color: #064e3b;
+}
+
+.light {
+    background: #f0fdf4;
+}
+
+.green {
+    background: #064e3b;
+    color: white;
+}
+
+.green h2 {
+    color: white;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    width: 280px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.gallery img {
+    width: 100%;
+    max-width: 280px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
 button {
     background: #087f5b;
     color: white;
@@ -49,12 +117,37 @@ button {
     padding: 14px 25px;
     border-radius: 5px;
     cursor: pointer;
+    font-size: 16px;
 }
-footer {
+
+button:hover {
     background: #064e3b;
+}
+
+a {
+    color: #087f5b;
+}
+
+footer {
+    background: #043c2e;
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
 }
 </style>
 </head>
@@ -62,144 +155,156 @@ footer {
 <body>
 
 <header>
-<h1>Global Helping Hands</h1>
-<p>Bringing Hope, Changing Lives</p>
+    <h1>Global Helping Hands</h1>
+    <p>Together, We Change Lives</p>
+    <p>Bringing hope to vulnerable communities.</p>
 </header>
 
 <nav>
-<a href="#home">Home</a>
-<a href="#about">About Us</a>
-<a href="#help">Our Work</a>
-<a href="#contact">Contact</a><a href="#donate">Donate</a><a href="#volunteer">Volunteer</a>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#impact">Impact</a>
+    <a href="#partners">Partners</a>
+    <a href="#donate">Donate</a>
+    <a href="#volunteer">Volunteer</a>
+    <a href="#contact">Contact</a>
 </nav>
 
 <div class="hero" id="home">
-<h2>Together, We Can Change Lives</h2>
-<p>Helping people with medical care, education, food, housing and emergencies.</p>
-<a href="#help"><button>Explore How to Help</button></a>
+    <h2>Together, We Can Change Lives</h2>
+    <p>Helping people with medical care, education, food, housing and emergencies.</p>
+    <a href="#help"><button>Explore How to Help</button></a>
 </div>
 
-<section id="about"><section id="projects" <section id="gallery"<section id="impact" style="background:#064e3b;color:white;text-align:center;">
-<h2>Our Impact</h2>
-<p>Together, we can create lasting positive change.</p>
-
-<h3>Better Healthcare</h3>
-<p>Supporting access to essential medical services.</p>
-
-<h3>More Learning Opportunities</h3>
-<p>Helping children build a brighter future through education.</p>
-
-<h3>Stronger Communities</h3>
-<p>Supporting families with food, shelter and emergency assistance.</p>
-
-<p><strong>Every act of kindness makes a difference.</strong></p>
-</section> style="background:#e6f4ef;">
-<h2>Our Photo Gallery</h2>
-<p>Moments of hope, kindness and community support.</p>
-
-<div style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px;">
-
-<div>
-<img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=400" alt="Children learning" width="250">
-<p>Education Support</p>
-</div>
-
-<div>
-<img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=400" alt="Community volunteers" width="250">
-<p>Community Support</p>
-</div>
-
-<div>
-<img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=400" alt="Helping children" width="250">
-<p>Helping Children</p>
-</div>
-
-</div>
-</section>style="background:#f0fdf4;">
-<h2>Our Projects</h2>
-
-<h3>Healthcare for All</h3>
-<p>Supporting people who need access to medical care.</p>
-
-<h3>Education for Children</h3>
-<p>Helping children access education and learning opportunities.</p>
-
-<h3>Food for Families</h3>
-<p>Supporting families facing food shortages.</p>
-
-<h3>Safe Housing</h3>
-<p>Helping vulnerable families find safe shelter.</p>
-
-<h3>Emergency Relief</h3>
-<p>Providing support to communities during emergencies.</p>
+<section id="about">
+    <h2>About Us</h2>
+    <p>Global Helping Hands is dedicated to supporting people in need and building stronger communities through compassion, care and practical assistance.</p>
 </section>
-<h2>About Us</h2>
-<p>Global Helping Hands is dedicated to supporting people in need and building stronger communities through compassion, care and practical assistance.</p>
+
+<section id="projects" class="light">
+    <h2>Our Projects</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Healthcare for All</h3>
+            <p>Supporting access to essential medical care.</p>
+        </div>
+        <div class="card">
+            <h3>Education for Children</h3>
+            <p>Helping children access learning opportunities.</p>
+        </div>
+        <div class="card">
+            <h3>Food for Families</h3>
+            <p>Supporting families facing food shortages.</p>
+        </div>
+        <div class="card">
+            <h3>Safe Housing</h3>
+            <p>Helping vulnerable families find safe shelter.</p>
+        </div>
+        <div class="card">
+            <h3>Emergency Relief</h3>
+            <p>Supporting communities during emergencies.</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Our Photo Gallery</h2>
+    <p>Moments of hope, kindness and community support.</p>
+    <div class="cards gallery">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=400" alt="Children learning">
+            <p>Education Support</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=400" alt="Community volunteers">
+            <p>Community Support</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=400" alt="Helping children">
+            <p>Helping Children</p>
+        </div>
+    </div>
+</section>
+
+<section id="impact" class="green">
+    <h2>Our Impact</h2>
+    <p>Together, we can create lasting positive change.</p>
+    <h3>Better Healthcare</h3>
+    <p>Supporting access to essential medical services.</p>
+    <h3>More Learning Opportunities</h3>
+    <p>Helping children build a brighter future.</p>
+    <h3>Stronger Communities</h3>
+    <p>Supporting families with food, shelter and emergency assistance.</p>
+    <p><strong>Every act of kindness makes a difference.</strong></p>
 </section>
 
 <section id="help">
-<h2>How We Help</h2>
-
-<h3>Medical Care</h3>
-<p>Supporting access to essential healthcare.</p>
-
-<h3>Education</h3>
-<p>Helping children and young people access learning opportunities.</p>
-
-<h3>Food and Housing</h3>
-<p>Supporting families facing hardship.</p>
-
-<h3>Emergency Support</h3>
-<p>Helping communities during difficult times.</p>
+    <h2>How We Help</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Medical Care</h3>
+            <p>Supporting access to essential healthcare.</p>
+        </div>
+        <div class="card">
+            <h3>Education</h3>
+            <p>Helping young people access learning.</p>
+        </div>
+        <div class="card">
+            <h3>Food and Housing</h3>
+            <p>Supporting families facing hardship.</p>
+        </div>
+        <div class="card">
+            <h3>Emergency Support</h3>
+            <p>Helping communities during difficult times.</p>
+        </div>
+    </div>
 </section>
 
-<section id="contact"><section id="partners" style="background:#e6f4ef;text-align:center;">
-<h2>Our Partners</h2>
-<p>We welcome individuals, businesses and organizations who share our vision of helping communities.</p>
-<p>Join us in making a difference.</p>
+<section id="partners" class="light">
+    <h2>Our Partners</h2>
+    <p>We welcome individuals, businesses and organizations who share our vision.</p>
+    <p>Join us in making a difference.</p>
 </section>
 
-<section id="faq" style="text-align:center;">
-<h2>Frequently Asked Questions</h2>
-
-<h3>How can I support Global Helping Hands?</h3>
-<p>You can donate, volunteer or partner with us.</p>
-
-<h3>Who benefits from our projects?</h3>
-<p>Children, families and vulnerable communities.</p>
-
-<h3>How can I become a volunteer?</h3>
-<p>Contact us through our email address.</p>
+<section id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <h3>How can I support Global Helping Hands?</h3>
+    <p>You can donate, volunteer or partner with us.</p>
+    <h3>Who benefits from our projects?</h3>
+    <p>Children, families and vulnerable communities.</p>
+    <h3>How can I become a volunteer?</h3>
+    <p>Contact us through our email address.</p>
 </section>
 
-<section id="social" style="background:#064e3b;color:white;text-align:center;">
-<h2>Connect With Us</h2>
-<p>Follow our journey and share our mission with others.</p>
-<p>Email: salminmansur14@gmail.com</p>
-</section><section id="donate" style="background:#e6f4ef;"><section id="volunteer" style="background:#f0fdf4;">
-<h2>Become a Volunteer</h2>
-<p>Join Global Helping Hands and help us bring hope to people in need.</p>
-<p>Volunteer your time, skills and compassion to make a difference.</p>
-<a href="mailto:salminmansur14@gmail.com">
-<button>Become a Volunteer</button>
-</a>
+<section id="donate" class="light">
+    <h2>Support Our Mission</h2>
+    <p>Your kindness can help provide medical care, education, food and emergency support.</p>
+    <p>Contact us to discuss safe and verified ways to contribute.</p>
+    <a href="mailto:salminmansur14@gmail.com">
+        <button>Contact Us to Donate</button>
+    </a>
 </section>
-<h2>Support Our Mission</h2>
-<p>Your kindness can help provide medical care, education, food and emergency support to people in need.</p>
-<p>Every contribution makes a difference.</p>
-<h3>Want to Make a Donation?</h3>
-<p>Please contact us to discuss safe and verified ways to contribute.</p>
-<a href="mailto:salminmansur14@gmail.com">
-<button>Contact Us to Donate</button>
-</a>
+
+<section id="volunteer">
+    <h2>Become a Volunteer</h2>
+    <p>Join Global Helping Hands and help us bring hope to people in need.</p>
+    <p>Volunteer your time, skills and compassion.</p>
+    <a href="mailto:salminmansur14@gmail.com">
+        <button>Become a Volunteer</button>
+    </a>
 </section>
-<h2>Contact Us</h2>
-<p>Interested in volunteering or partnering with us?</p>
-<p>Email: <a href="mailto:salminmansur14@gmail.com">salminmansur14@gmail.com</a></p>
+
+<section id="contact" class="light">
+    <h2>Contact Us</h2>
+    <p>Interested in volunteering or partnering with us?</p>
+    <p>Email: <a href="mailto:salminmansur14@gmail.com">salminmansur14@gmail.com</a></p>
 </section>
 
 <footer>
-<p>© 2026 Global Helping Hands. All rights reserved.</p>
+    <p>© 2026 Global Helping Hands. All rights reserved.</p>
+    <p>Together, We Change Lives.</p>
 </footer>
 
 </body>
