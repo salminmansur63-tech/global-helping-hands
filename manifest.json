@@ -1,10 +1,12 @@
-{
+ {
+  "id": "./",
   "name": "Global Helping Hands",
   "short_name": "Helping Hands",
   "description": "Together, we can change lives.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#ffffff",
   "theme_color": "#0b6b45",
   "icons": []
