@@ -330,5 +330,43 @@ footer {
         <button>Donate Now</button>
     </a>
 </section>
-</body>
+</body><section id="volunteer" class="light">
+    <h2>Volunteer Registration</h2>
+    <p>Join us and make a difference in your community.</p>
+
+    <form action="https://formsubmit.co/salminmansur14@gmail.com" method="POST">
+
+        <input type="hidden" name="_subject" value="New Volunteer Registration">
+        <input type="hidden" name="_captcha" value="true">
+
+        <p>
+            <input type="text" name="Full Name" placeholder="Full Name" required>
+        </p>
+
+        <p>
+            <input type="email" name="Email" placeholder="Email Address" required>
+        </p>
+
+        <p>
+            <input type="tel" name="Phone" placeholder="Phone Number" required>
+        </p>
+
+        <p>
+            <select name="Area of Interest" required>
+                <option value="">Choose Area of Interest</option>
+                <option>Healthcare</option>
+                <option>Education</option>
+                <option>Food Support</option>
+                <option>Community Work</option>
+                <option>Emergency Relief</option>
+            </select>
+        </p>
+
+        <p>
+            <textarea name="Why I Want to Volunteer" placeholder="Tell us why you want to volunteer" required></textarea>
+        </p>
+
+        <button type="submit">Submit Registration</button>
+    </form>
+</section>
 </html>
