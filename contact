@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,6 +7,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Global Helping Hands | Changing Lives</title>
+
+<meta name="description" content="Global Helping Hands supports vulnerable communities through healthcare, education, food assistance and emergency relief.">
 
 <style>
 * {
@@ -34,7 +37,7 @@ header h1 {
 
 nav {
     background: #043c2e;
-    padding: 15px;
+    padding: 12px;
     text-align: center;
     position: sticky;
     top: 0;
@@ -44,8 +47,9 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
-    margin: 10px;
+    margin: 8px;
     display: inline-block;
+    font-size: 15px;
 }
 
 nav a:hover {
@@ -66,6 +70,7 @@ nav a:hover {
 section {
     padding: 55px 20px;
     text-align: center;
+    scroll-margin-top: 75px;
 }
 
 section h2 {
@@ -128,6 +133,10 @@ a {
     color: #087f5b;
 }
 
+nav a {
+    color: white;
+}
+
 form {
     max-width: 550px;
     margin: 25px auto;
@@ -153,11 +162,33 @@ form button {
     width: 100%;
 }
 
+.bank-details {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.founder-contact a {
+    color: #a7f3d0;
+    text-decoration: none;
+}
+
+.founder-contact a:hover {
+    text-decoration: underline;
+}
+
 footer {
     background: #043c2e;
     color: white;
     text-align: center;
-    padding: 25px;
+    padding: 30px 20px;
+}
+
+footer h3 {
+    color: white;
 }
 
 @media (max-width: 600px) {
@@ -172,6 +203,15 @@ footer {
     nav a {
         margin: 5px;
         font-size: 14px;
+    }
+
+    section {
+        padding: 40px 15px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
     }
 }
 </style>
@@ -192,6 +232,7 @@ footer {
     <a href="#gallery">Gallery</a>
     <a href="#impact">Impact</a>
     <a href="#partners">Partners</a>
+    <a href="#faq">FAQ</a>
     <a href="#donate">Donate</a>
     <a href="#volunteer">Volunteer</a>
     <a href="#contact">Contact</a>
@@ -205,28 +246,37 @@ footer {
 
 <section id="about">
     <h2>About Us</h2>
-    <p>Global Helping Hands is dedicated to supporting people in need and building stronger communities through compassion, care and practical assistance.</p>
+    <p>
+        Global Helping Hands is dedicated to supporting people in need
+        and building stronger communities through compassion, care
+        and practical assistance.
+    </p>
 </section>
 
 <section id="projects" class="light">
     <h2>Our Projects</h2>
+
     <div class="cards">
         <div class="card">
             <h3>Healthcare for All</h3>
             <p>Supporting access to essential medical care.</p>
         </div>
+
         <div class="card">
             <h3>Education for Children</h3>
             <p>Helping children access learning opportunities.</p>
         </div>
+
         <div class="card">
             <h3>Food for Families</h3>
             <p>Supporting families facing food shortages.</p>
         </div>
+
         <div class="card">
             <h3>Safe Housing</h3>
             <p>Helping vulnerable families find safe shelter.</p>
         </div>
+
         <div class="card">
             <h3>Emergency Relief</h3>
             <p>Supporting communities during emergencies.</p>
@@ -240,15 +290,20 @@ footer {
 
     <div class="cards gallery">
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=400" alt="Children learning">
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=400"
+                 alt="Children learning">
             <p>Education Support</p>
         </div>
+
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=400" alt="Community volunteers">
+            <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=400"
+                 alt="Community volunteers">
             <p>Community Support</p>
         </div>
+
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=400" alt="Helping children">
+            <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=400"
+                 alt="Helping children">
             <p>Helping Children</p>
         </div>
     </div>
@@ -257,30 +312,38 @@ footer {
 <section id="impact" class="green">
     <h2>Our Impact</h2>
     <p>Together, we can create lasting positive change.</p>
+
     <h3>Better Healthcare</h3>
     <p>Supporting access to essential medical services.</p>
+
     <h3>More Learning Opportunities</h3>
     <p>Helping children build a brighter future.</p>
+
     <h3>Stronger Communities</h3>
     <p>Supporting families with food, shelter and emergency assistance.</p>
+
     <p><strong>Every act of kindness makes a difference.</strong></p>
 </section>
 
 <section id="help">
     <h2>How We Help</h2>
+
     <div class="cards">
         <div class="card">
             <h3>Medical Care</h3>
             <p>Supporting access to essential healthcare.</p>
         </div>
+
         <div class="card">
             <h3>Education</h3>
             <p>Helping young people access learning.</p>
         </div>
+
         <div class="card">
             <h3>Food and Housing</h3>
             <p>Supporting families facing hardship.</p>
         </div>
+
         <div class="card">
             <h3>Emergency Support</h3>
             <p>Helping communities during difficult times.</p>
@@ -290,25 +353,35 @@ footer {
 
 <section id="partners" class="light">
     <h2>Our Partners</h2>
-    <p>We welcome individuals, businesses and organizations who share our vision.</p>
+    <p>
+        We welcome individuals, businesses and organizations
+        who share our vision.
+    </p>
     <p>Join us in making a difference.</p>
 </section>
 
 <section id="faq">
     <h2>Frequently Asked Questions</h2>
+
     <h3>How can I support Global Helping Hands?</h3>
     <p>You can donate, volunteer or partner with us.</p>
+
     <h3>Who benefits from our projects?</h3>
     <p>Children, families and vulnerable communities.</p>
+
     <h3>How can I become a volunteer?</h3>
     <p>Complete our volunteer registration form.</p>
 </section>
 
 <section id="donate" class="light">
     <h2>Support Our Mission</h2>
-    <p>Your donation helps provide food, education, healthcare and emergency assistance.</p>
 
-    <h3>Choose a Donation Amount</h3>
+    <p>
+        Your donation helps provide food, education,
+        healthcare and emergency assistance.
+    </p>
+
+    <h3>Suggested Donation Amounts</h3>
 
     <div class="cards">
         <div class="card">
@@ -328,34 +401,63 @@ footer {
     </div>
 
     <h3>International Donations</h3>
-    <p>We welcome support from individuals and organizations around the world.</p>
-    <p>International supporters can contact us to discuss available donation methods.</p>
 
-   <h3>Bank Transfer Donations</h3>
-<p><strong>Bank:</strong> Premier Bank</p>
-<p><strong>Account Name:</strong> G H H</p>
-<p><strong>Account Number:</strong> 0020004601</p>
-<p><strong>Branch:</strong> Kisumu, Kenya</p>
+    <p>
+        We welcome support from individuals and organizations
+        around the world.
+    </p>
+
+    <p>
+        International supporters can contact us to discuss
+        available donation methods.
+    </p>
+
+    <div class="bank-details">
+        <h3>Bank Transfer Donations</h3>
+
+        <p><strong>Bank:</strong> Premier Bank</p>
+        <p><strong>Account Name:</strong> G H H</p>
+        <p><strong>Account Number:</strong> 0020004601</p>
+        <p><strong>Branch:</strong> Kisumu, Kenya</p>
+
+        <p>Thank you for supporting Global Helping Hands!</p>
+    </div>
 
     <a href="mailto:salminmansur14@gmail.com">
-        <button>Contact Us to Donate</button>
+        <button type="button">Contact Us to Donate</button>
     </a>
 </section>
 
 <section id="volunteer" class="light">
     <h2>Volunteer Registration</h2>
+
     <p>Join us and make a difference in your community.</p>
 
-    <form action="https://formsubmit.co/salminmansur14@gmail.com" method="POST">
+    <form action="https://formsubmit.co/salminmansur14@gmail.com"
+          method="POST">
 
-        <input type="hidden" name="_subject" value="New Volunteer Registration">
-        <input type="hidden" name="_captcha" value="true">
+        <input type="hidden"
+               name="_subject"
+               value="New Volunteer Registration">
 
-        <input type="text" name="Full Name" placeholder="Full Name" required>
+        <input type="hidden"
+               name="_captcha"
+               value="true">
 
-        <input type="email" name="Email" placeholder="Email Address" required>
+        <input type="text"
+               name="Full Name"
+               placeholder="Full Name"
+               required>
 
-        <input type="tel" name="Phone" placeholder="Phone Number" required>
+        <input type="email"
+               name="Email"
+               placeholder="Email Address"
+               required>
+
+        <input type="tel"
+               name="Phone"
+               placeholder="Phone Number"
+               required>
 
         <select name="Area of Interest" required>
             <option value="">Choose Area of Interest</option>
@@ -366,29 +468,49 @@ footer {
             <option>Emergency Relief</option>
         </select>
 
-        <textarea name="Why I Want to Volunteer" placeholder="Tell us why you want to volunteer" required></textarea>
+        <textarea name="Why I Want to Volunteer"
+                  placeholder="Tell us why you want to volunteer"
+                  required></textarea>
 
         <button type="submit">Submit Registration</button>
     </form>
 </section>
 
 <section id="contact" class="light">
-    <h2>Contact Us</h2>
-    <p>Interested in volunteering or partnering with us?</p>
-    <p>Email:
-        <a href="mailto:salminmansur14@gmail.com">salminmansur14@gmail.com</a>
+    <h2>Contact Global Helping Hands</h2>
+
+    <p>Interested in volunteering, donating or partnering with us?</p>
+
+    <p>
+        Email:
+        <a href="mailto:salminmansur14@gmail.com">
+            salminmansur14@gmail.com
+        </a>
     </p>
 </section>
 
 <footer>
+    <h3>Founder Contact</h3>
+
+    <p>
+        Safaricom:
+        <a href="tel:+254714543533">+254 714 543 533</a>
+    </p>
+
+    <p>
+        Airtel:
+        <a href="tel:+254738376470">+254 738 376 470</a>
+    </p>
+
+    <p>
+        Email:
+        <a href="mailto:salminmansur14@gmail.com">
+            salminmansur14@gmail.com
+        </a>
+    </p>
+
     <p>© 2026 Global Helping Hands. All rights reserved.</p>
-    <p>Together, We Change Lives.</p><h3>Founder Contact</h3>
-<p><strong>Safaricom:</strong> +254 714 543 533</p>
-<p><strong>Airtel:</strong> +254 738 376 470</p>
-<p><strong>Email:</strong>
-<a href="mailto:salminmansur14@gmail.com">
-salminmansur14@gmail.com
-</a></p>
+    <p>Together, We Change Lives.</p>
 </footer>
 
 </body>
