@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -23,7 +24,7 @@ header {
     background: #064e3b;
     color: white;
     text-align: center;
-    padding: 35px 20px;
+    padding: 40px 20px;
 }
 
 header h1 {
@@ -127,6 +128,31 @@ a {
     color: #087f5b;
 }
 
+form {
+    max-width: 550px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+form button {
+    width: 100%;
+}
+
 footer {
     background: #043c2e;
     color: white;
@@ -211,6 +237,7 @@ footer {
 <section id="gallery">
     <h2>Our Photo Gallery</h2>
     <p>Moments of hope, kindness and community support.</p>
+
     <div class="cards gallery">
         <div class="card">
             <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=400" alt="Children learning">
@@ -274,63 +301,45 @@ footer {
     <h3>Who benefits from our projects?</h3>
     <p>Children, families and vulnerable communities.</p>
     <h3>How can I become a volunteer?</h3>
-    <p>Contact us through our email address.</p>
+    <p>Complete our volunteer registration form.</p>
 </section>
 
-<section id="donate" class="light">
-    <h2>Support Our Mission</h2>
-    <p>Your kindness can help provide medical care, education, food and emergency support.</p>
-    <p>Contact us to discuss safe and verified ways to contribute.</p>
-    <a href="mailto:salminmansur14@gmail.com">
-        <button>Contact Us to Donate</button>
-    </a>
-</section>
-
-<section id="volunteer">
-    <h2>Become a Volunteer</h2>
-    <p>Join Global Helping Hands and help us bring hope to people in need.</p>
-    <p>Volunteer your time, skills and compassion.</p>
-    <a href="mailto:salminmansur14@gmail.com">
-        <button>Become a Volunteer</button>
-    </a>
-</section>
-
-<section id="contact" class="light">
-    <h2>Contact Us</h2>
-    <p>Interested in volunteering or partnering with us?</p>
-    <p>Email: <a href="mailto:salminmansur14@gmail.com">salminmansur14@gmail.com</a></p>
-</section>
-
-<footer>
-    <p>© 2026 Global Helping Hands. All rights reserved.</p>
-    <p>Together, We Change Lives.</p>
-</footer>
 <section id="donate" class="light">
     <h2>Support Our Mission</h2>
     <p>Your donation helps provide food, education, healthcare and emergency assistance.</p>
 
     <h3>Choose a Donation Amount</h3>
+
     <div class="cards">
         <div class="card">
             <h3>KSh 500</h3>
             <p>Help provide basic supplies.</p>
         </div>
+
         <div class="card">
             <h3>KSh 1,000</h3>
             <p>Support a family in need.</p>
         </div>
+
         <div class="card">
             <h3>KSh 2,500</h3>
             <p>Support community projects.</p>
         </div>
     </div>
 
-    <p>Contact us to arrange a secure donation.</p>
+    <h3>International Donations</h3>
+    <p>We welcome support from individuals and organizations around the world.</p>
+    <p>International supporters can contact us to discuss available donation methods.</p>
+
+    <h3>Bank Transfer Donations</h3>
+    <p>Our official donation banking details will be published here once confirmed.</p>
+
     <a href="mailto:salminmansur14@gmail.com">
-        <button>Donate Now</button>
+        <button>Contact Us to Donate</button>
     </a>
 </section>
-</body><section id="volunteer" class="light">
+
+<section id="volunteer" class="light">
     <h2>Volunteer Registration</h2>
     <p>Join us and make a difference in your community.</p>
 
@@ -339,34 +348,39 @@ footer {
         <input type="hidden" name="_subject" value="New Volunteer Registration">
         <input type="hidden" name="_captcha" value="true">
 
-        <p>
-            <input type="text" name="Full Name" placeholder="Full Name" required>
-        </p>
+        <input type="text" name="Full Name" placeholder="Full Name" required>
 
-        <p>
-            <input type="email" name="Email" placeholder="Email Address" required>
-        </p>
+        <input type="email" name="Email" placeholder="Email Address" required>
 
-        <p>
-            <input type="tel" name="Phone" placeholder="Phone Number" required>
-        </p>
+        <input type="tel" name="Phone" placeholder="Phone Number" required>
 
-        <p>
-            <select name="Area of Interest" required>
-                <option value="">Choose Area of Interest</option>
-                <option>Healthcare</option>
-                <option>Education</option>
-                <option>Food Support</option>
-                <option>Community Work</option>
-                <option>Emergency Relief</option>
-            </select>
-        </p>
+        <select name="Area of Interest" required>
+            <option value="">Choose Area of Interest</option>
+            <option>Healthcare</option>
+            <option>Education</option>
+            <option>Food Support</option>
+            <option>Community Work</option>
+            <option>Emergency Relief</option>
+        </select>
 
-        <p>
-            <textarea name="Why I Want to Volunteer" placeholder="Tell us why you want to volunteer" required></textarea>
-        </p>
+        <textarea name="Why I Want to Volunteer" placeholder="Tell us why you want to volunteer" required></textarea>
 
         <button type="submit">Submit Registration</button>
     </form>
 </section>
+
+<section id="contact" class="light">
+    <h2>Contact Us</h2>
+    <p>Interested in volunteering or partnering with us?</p>
+    <p>Email:
+        <a href="mailto:salminmansur14@gmail.com">salminmansur14@gmail.com</a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Global Helping Hands. All rights reserved.</p>
+    <p>Together, We Change Lives.</p>
+</footer>
+
+</body>
 </html>
