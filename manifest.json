@@ -1,10 +1,8 @@
  {
-  "id": "./",
   "name": "Global Helping Hands",
   "short_name": "Helping Hands",
-  "description": "Together, we can change lives.",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/global-helping-hands/",
+  "scope": "/global-helping-hands/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#0b6b45",
@@ -12,8 +10,7 @@
     {
       "src": "icon.svg",
       "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
+      "type": "image/svg+xml"
     }
   ]
 }
