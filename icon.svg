@@ -1,0 +1,17 @@
+Now click **Add file → Create new file**.
+
+Name the file:
+
+`icon.svg`
+
+Paste this complete code:
+
+```
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="100" fill="#0b6b45"/>
+  <path d="M256 390 C100 290 100 170 190 150 C225 140 250 165 256 190 C275 130 390 135 400 220 C410 290 330 350 256 390Z" fill="white"/>
+  <path d="M256 190 V340 M180 265 H332" stroke="#0b6b45" stroke-width="22" stroke-linecap="round"/>
+</svg>
+```
+
+Then click **Commit changes**.
