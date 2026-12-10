@@ -1,82 +1,152 @@
- <!DOCTYPE html>
+ 
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Global Helping Hands</title>
+<title>Global Helping Hands | Changing Lives</title>
 
 <style>
-* { box-sizing: border-box; scroll-behavior: smooth; }
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     color: #333;
-    line-height: 1.6;
+    line-height: 1.7;
 }
 
 header {
     background: #064e3b;
     color: white;
-    padding: 25px 15px;
     text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
 }
 
 nav {
     background: #043c2e;
-    padding: 15px;
+    padding: 16px;
     text-align: center;
     position: sticky;
     top: 0;
+    z-index: 10;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 0 15px;
+    margin: 0 12px;
     font-weight: bold;
 }
 
 .hero {
     background: #e6f4ef;
-    padding: 65px 20px;
     text-align: center;
+    padding: 65px 20px;
 }
 
-.hero h2 { color: #064e3b; font-size: 32px; }
+.hero h2 {
+    color: #064e3b;
+    font-size: 36px;
+}
+
+.hero img {
+    width: 100%;
+    max-width: 850px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 20px;
+}
 
 section {
-    padding: 45px 20px;
-    max-width: 950px;
+    max-width: 1100px;
     margin: auto;
+    padding: 55px 20px;
 }
 
-h2 { color: #064e3b; }
+h2 {
+    color: #064e3b;
+    text-align: center;
+}
 
 .button {
     display: inline-block;
     background: #087f5b;
     color: white;
-    padding: 12px 25px;
+    padding: 13px 25px;
     text-decoration: none;
-    border-radius: 5px;
-    margin-top: 10px;
+    border-radius: 6px;
+    margin-top: 12px;
+}
+
+.button:hover, button:hover {
+    background: #043c2e;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #f3faf6;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card h3, .card p {
+    padding: 0 15px;
+}
+
+.donate {
+    background: #e6f4ef;
+    text-align: center;
+}
+
+form {
+    max-width: 650px;
+    margin: 25px auto;
 }
 
 input, select, textarea {
+    display: block;
     width: 100%;
-    padding: 12px;
-    margin: 8px 0 15px;
+    padding: 13px;
+    margin: 8px 0 18px;
     border: 1px solid #ccc;
-    border-radius: 4px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+label {
+    font-weight: bold;
 }
 
 button {
     background: #087f5b;
     color: white;
-    border: 0;
-    padding: 13px 25px;
+    border: none;
+    padding: 14px 25px;
     border-radius: 5px;
+    font-size: 16px;
     cursor: pointer;
 }
 
@@ -85,6 +155,22 @@ footer {
     color: white;
     text-align: center;
     padding: 25px;
+}
+
+@media(max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .hero img {
+        height: 230px;
+    }
 }
 </style>
 </head>
@@ -98,46 +184,101 @@ footer {
 
 <nav>
 <a href="#about">About</a>
+<a href="#mission">Our Mission</a>
 <a href="#donate">Donate</a>
 <a href="#volunteer">Volunteer</a>
 <a href="#contact">Contact</a>
 </nav>
 
 <div class="hero">
-<h2>Welcome to Global Helping Hands</h2>
-<p>One world. One humanity. Many helping hands.</p>
-<p>Together, we can bring hope, care and support to people in need.</p>
+<h2>One World. One Humanity. Many Helping Hands.</h2>
+<p>Bringing hope, compassion and practical support to people in need.</p>
 <a class="button" href="#donate">Support Our Mission</a>
+
+<img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1200"
+alt="Children receiving support">
 </div>
 
 <section id="about">
-<h2>About Us</h2>
-<p>Global Helping Hands is dedicated to supporting people in need and building stronger communities through compassion, care and practical assistance.</p>
-<p>Our mission is to help communities through medical care, education, food, housing and emergency support.</p>
+<h2>About Global Helping Hands</h2>
+<p>
+Global Helping Hands is dedicated to supporting people in need and
+building stronger communities through compassion, care and practical
+assistance.
+</p>
+<p>
+We believe that every human being deserves dignity, opportunity,
+safety and hope. Through kindness, donations, partnerships and
+volunteer support, we aim to make a meaningful difference in people's lives.
+</p>
 </section>
 
-<section id="donate">
-<h2>Donate</h2>
-<p>Your kindness can change someone's life. Every contribution, big or small, helps us support people and families in need.</p>
-<p>Join us in bringing hope and making a difference.</p>
-<a class="button" href="mailto:salminmansur14@gmail.com?subject=Donation%20Inquiry">Contact Us to Donate</a>
+<section id="mission">
+<h2>Our Mission</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=700" alt="Medical care">
+<h3>Medical Care</h3>
+<p>Supporting access to healthcare and essential medical assistance.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=700" alt="Education">
+<h3>Education</h3>
+<p>Helping children and communities access learning opportunities.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=700" alt="Food assistance">
+<h3>Food Support</h3>
+<p>Helping families access food and basic necessities.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=700" alt="Community volunteers">
+<h3>Community Support</h3>
+<p>Working together to strengthen and support communities.</p>
+</div>
+
+</div>
+</section>
+
+<section class="donate" id="donate">
+<h2>Make a Difference Today</h2>
+<p>
+Your kindness can bring hope to someone in need.
+Every contribution, big or small, can help change lives.
+</p>
+<p>
+For international donations, bank transfers and other
+donation arrangements, please contact us.
+</p>
+<a class="button" href="mailto:salminmansur14@gmail.com?subject=Donation%20Inquiry">
+Contact Us to Donate
+</a>
 </section>
 
 <section id="volunteer">
-<h2>Volunteer With Us</h2>
-<p>Become part of our helping hands. Your time and skills can make a real difference.</p>
+<h2>Become a Volunteer</h2>
+<p style="text-align:center">
+Your time, skills and kindness can make a real difference.
+Join our helping hands.
+</p>
 
 <form action="https://formsubmit.co/salminmansur14@gmail.com" method="POST">
+
 <input type="hidden" name="_subject" value="New Volunteer Registration">
 
 <label>Full Name</label>
-<input type="text" name="name" required>
+<input type="text" name="name" placeholder="Your full name" required>
 
 <label>Email Address</label>
-<input type="email" name="email" required>
+<input type="email" name="email" placeholder="Your email" required>
 
 <label>Phone Number</label>
-<input type="tel" name="phone">
+<input type="tel" name="phone" placeholder="Your phone number">
 
 <label>Area of Interest</label>
 <select name="interest" required>
@@ -150,17 +291,26 @@ footer {
 </select>
 
 <label>Why I Want to Volunteer</label>
-<textarea name="message" rows="4"></textarea>
+<textarea name="message" rows="5" placeholder="Tell us about yourself"></textarea>
 
-<button type="submit">Register as Volunteer</button>
+<button type="submit">Register as a Volunteer</button>
+
 </form>
 </section>
 
 <section id="contact">
-<h2>Contact Us</h2>
-<p>Email: salminmansur14@gmail.com</p>
-<p>We welcome your questions, support and partnership.</p>
-<a class="button" href="mailto:salminmansur14@gmail.com">Send Us an Email</a>
+<h2>Contact Global Helping Hands</h2>
+<p style="text-align:center">
+We welcome your questions, donations, partnerships and support.
+</p>
+<p style="text-align:center">
+Email: salminmansur14@gmail.com
+</p>
+<p style="text-align:center">
+<a class="button" href="mailto:salminmansur14@gmail.com">
+Send Us an Email
+</a>
+</p>
 </section>
 
 <footer>
