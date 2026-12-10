@@ -1,280 +1,90 @@
- 
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="google-site-verification" content="z3ypiZdxt1Qb5_WSxa6rm2e34yPObJTzwWdYQB1XS5o" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Global Helping Hands | Changing Lives</title>
-<meta name="description" content="Global Helping Hands brings people together to support communities through donations, volunteering and humanitarian projects.">
+<title>Global Helping Hands</title>
 
 <style>
-* {
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
+* { box-sizing: border-box; scroll-behavior: smooth; }
 
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     color: #333;
     line-height: 1.6;
-    background: #fff;
 }
 
 header {
-    background: #075b45;
+    background: #064e3b;
     color: white;
-    padding: 18px 6%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-}
-
-.logo h1 {
-    margin: 0;
-    font-size: 25px;
-}
-
-.logo span {
-    color: #ffd166;
+    padding: 25px 15px;
+    text-align: center;
 }
 
 nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
+    background: #043c2e;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
 }
 
 nav a {
     color: white;
     text-decoration: none;
+    margin: 0 15px;
     font-weight: bold;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: #ffd166;
 }
 
 .hero {
-    min-height: 480px;
-    background:
-    linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
-    url("https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1600&q=80")
-    center/cover;
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    background: #e6f4ef;
+    padding: 65px 20px;
     text-align: center;
-    padding: 60px 20px;
 }
 
-.hero-content {
-    max-width: 800px;
-}
-
-.hero h2 {
-    font-size: 44px;
-    margin-bottom: 15px;
-}
-
-.hero p {
-    font-size: 19px;
-}
-
-.btn {
-    display: inline-block;
-    background: #f4a62a;
-    color: #222;
-    padding: 13px 25px;
-    margin: 10px 5px;
-    border-radius: 5px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.btn:hover {
-    background: #ffd166;
-}
+.hero h2 { color: #064e3b; font-size: 32px; }
 
 section {
-    padding: 65px 8%;
+    padding: 45px 20px;
+    max-width: 950px;
+    margin: auto;
 }
 
-.section-title {
-    text-align: center;
-    color: #075b45;
-    font-size: 30px;
-    margin-bottom: 15px;
-}
+h2 { color: #064e3b; }
 
-.section-intro {
-    text-align: center;
-    max-width: 750px;
-    margin: 0 auto 35px;
-}
-
-.about, .gallery, .faq {
-    background: #f5f8f6;
-}
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 22px;
-}
-
-.card {
-    background: white;
-    padding: 25px;
-    border-radius: 8px;
-    box-shadow: 0 3px 12px rgba(0,0,0,.08);
-}
-
-.card h3 {
-    color: #075b45;
-}
-
-.card img {
-    width: 100%;
-    height: 190px;
-    object-fit: cover;
-    border-radius: 6px;
-}
-
-.gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 15px;
-}
-
-.gallery-grid img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.impact {
-    background: #075b45;
+.button {
+    display: inline-block;
+    background: #087f5b;
     color: white;
-    text-align: center;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
 }
 
-.impact h2 {
-    color: white;
-}
-
-.impact-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    gap: 20px;
-    margin-top: 30px;
-}
-
-.impact-item h3 {
-    color: #ffd166;
-    font-size: 30px;
-    margin-bottom: 5px;
-}
-
-.donation {
-    background: #fff9ed;
-}
-
-.bank-details {
-    max-width: 600px;
-    margin: 25px auto;
-    padding: 25px;
-    background: white;
-    border-left: 5px solid #075b45;
-    border-radius: 6px;
-    box-shadow: 0 3px 12px rgba(0,0,0,.08);
-}
-
-form {
-    max-width: 650px;
-    margin: 25px auto;
-    background: white;
-    padding: 25px;
-    border-radius: 8px;
-    box-shadow: 0 3px 12px rgba(0,0,0,.08);
-}
-
-form input, form select, form textarea {
+input, select, textarea {
     width: 100%;
-    padding: 13px;
-    margin: 9px 0 16px;
+    padding: 12px;
+    margin: 8px 0 15px;
     border: 1px solid #ccc;
-    border-radius: 5px;
-    font-size: 15px;
+    border-radius: 4px;
 }
 
-form button {
-    background: #075b45;
+button {
+    background: #087f5b;
     color: white;
-    border: none;
-    padding: 14px 25px;
+    border: 0;
+    padding: 13px 25px;
     border-radius: 5px;
-    font-size: 16px;
     cursor: pointer;
 }
 
-form button:hover {
-    background: #08785b;
-}
-
-.faq-item {
-    max-width: 800px;
-    margin: 15px auto;
-    padding: 18px;
-    background: white;
-    border-radius: 6px;
-}
-
-.contact {
-    text-align: center;
-}
-
-.contact a {
-    color: #075b45;
-    font-weight: bold;
-}
-
 footer {
-    background: #063d30;
+    background: #043c2e;
     color: white;
     text-align: center;
-    padding: 30px 15px;
-}
-
-footer a {
-    color: #ffd166;
-    text-decoration: none;
-}
-
-@media (max-width: 700px) {
-    header {
-        justify-content: center;
-        text-align: center;
-    }
-
-    nav {
-        justify-content: center;
-        margin-top: 15px;
-        gap: 12px;
-    }
-
-    .hero h2 {
-        font-size: 32px;
-    }
-
-    section {
-        padding: 45px 6%;
-    }
+    padding: 25px;
 }
 </style>
 </head>
@@ -282,258 +92,81 @@ footer a {
 <body>
 
 <header>
-    <div class="logo">
-        <h1>Global <span>Helping Hands</span></h1>
-    </div>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#donate">Donate</a>
-        <a href="#volunteer">Volunteer</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<h1>Global Helping Hands</h1>
+<p>Together, We Can Change Lives</p>
 </header>
 
-<main>
+<nav>
+<a href="#about">About</a>
+<a href="#donate">Donate</a>
+<a href="#volunteer">Volunteer</a>
+<a href="#contact">Contact</a>
+</nav>
 
-<section class="hero" id="home">
-    <div class="hero-content">
-        <h2>Together, We Can Change Lives</h2>
-        <p>
-            Bringing people together to support vulnerable communities,
-            create opportunities and build a better future for everyone.
-        </p>
-        <a href="#donate" class="btn">Donate Now</a>
-        <a href="#volunteer" class="btn">Become a Volunteer</a>
-    </div>
+<div class="hero">
+<h2>Welcome to Global Helping Hands</h2>
+<p>One world. One humanity. Many helping hands.</p>
+<p>Together, we can bring hope, care and support to people in need.</p>
+<a class="button" href="#donate">Support Our Mission</a>
+</div>
+
+<section id="about">
+<h2>About Us</h2>
+<p>Global Helping Hands is dedicated to supporting people in need and building stronger communities through compassion, care and practical assistance.</p>
+<p>Our mission is to help communities through medical care, education, food, housing and emergency support.</p>
 </section>
 
-<section class="about" id="about">
-    <h2 class="section-title">About Us</h2>
-    <p class="section-intro">
-        Global Helping Hands is a humanitarian initiative committed to
-        helping people in need and bringing hope to communities.
-        We believe that every person can make a difference.
-    </p>
-
-    <div class="cards">
-        <div class="card">
-            <h3>Our Mission</h3>
-            <p>To support vulnerable people through kindness, community support and meaningful humanitarian action.</p>
-        </div>
-
-        <div class="card">
-            <h3>Our Vision</h3>
-            <p>A world where everyone has the opportunity to live with dignity, hope and equal opportunities.</p>
-        </div>
-
-        <div class="card">
-            <h3>Our Values</h3>
-            <p>Compassion, honesty, teamwork, respect, transparency and service to humanity.</p>
-        </div>
-    </div>
-</section>
-
-<section id="projects">
-    <h2 class="section-title">Our Projects</h2>
-    <p class="section-intro">
-        We aim to make a positive difference through community-focused activities and humanitarian support.
-    </p>
-
-    <div class="cards">
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=700&q=80" alt="Children receiving community support">
-            <h3>Supporting Children</h3>
-            <p>Helping children access basic needs, educational opportunities and a brighter future.</p>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=700&q=80" alt="Volunteers helping a community">
-            <h3>Community Support</h3>
-            <p>Bringing people together to assist families and individuals facing difficult circumstances.</p>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=700&q=80" alt="Volunteers working together">
-            <h3>Volunteer Activities</h3>
-            <p>Encouraging people to give their time, skills and energy to help others.</p>
-        </div>
-    </div>
-</section>
-
-<section class="gallery" id="gallery">
-    <h2 class="section-title">Photo Gallery</h2>
-    <p class="section-intro">Every helping hand can bring hope and create positive change.</p>
-
-    <div class="gallery-grid">
-        <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=700&q=80" alt="Community volunteers">
-        <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=700&q=80" alt="Children together">
-        <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=700&q=80" alt="People supporting a cause">
-        <img src="https://images.unsplash.com/photo-1594708767771-a7502209ff51?auto=format&fit=crop&w=700&q=80" alt="Humanitarian support">
-    </div>
-</section>
-
-<section class="impact">
-    <h2 class="section-title">Making a Difference Together</h2>
-    <p>Every donation, volunteer and act of kindness matters.</p>
-
-    <div class="impact-grid">
-        <div class="impact-item">
-            <h3>Hope</h3>
-            <p>Creating brighter futures</p>
-        </div>
-        <div class="impact-item">
-            <h3>Care</h3>
-            <p>Supporting those in need</p>
-        </div>
-        <div class="impact-item">
-            <h3>Unity</h3>
-            <p>Working together</p>
-        </div>
-    </div>
-</section>
-
-<section class="donation" id="donate">
-    <h2 class="section-title">Support Our Mission</h2>
-    <p class="section-intro">
-        Your contribution can help us support people and communities in need.
-        Every contribution makes a difference.
-    </p>
-
-    <div class="cards">
-        <div class="card">
-            <h3>KSh 500</h3>
-            <p>Make a contribution towards community support.</p>
-        </div>
-        <div class="card">
-            <h3>KSh 1,000</h3>
-            <p>Help us reach more people in need.</p>
-        </div>
-        <div class="card">
-            <h3>KSh 2,500</h3>
-            <p>Give additional support to our humanitarian work.</p>
-        </div>
-    </div>
-
-    <div class="bank-details">
-        <h3>Bank Transfer Details</h3>
-        <p><strong>Bank:</strong> Premier Bank</p>
-        <p><strong>Account Name:</strong> G H H</p>
-        <p><strong>Account Number:</strong> 0020004601</p>
-        <p><strong>Branch:</strong> Kisumu, Kenya</p>
-        <p>After making a transfer, please contact us by email so that we can confirm your contribution.</p>
-    </div>
-
-    <p class="section-intro">
-        International supporters are welcome to contact us for information about making contributions from outside Kenya.
-    </p>
+<section id="donate">
+<h2>Donate</h2>
+<p>Your kindness can change someone's life. Every contribution, big or small, helps us support people and families in need.</p>
+<p>Join us in bringing hope and making a difference.</p>
+<a class="button" href="mailto:salminmansur14@gmail.com?subject=Donation%20Inquiry">Contact Us to Donate</a>
 </section>
 
 <section id="volunteer">
-    <h2 class="section-title">Become a Volunteer</h2>
-    <p class="section-intro">
-        Join our team and help make a positive difference.
-        Share your time, skills and passion for helping others.
-    </p>
+<h2>Volunteer With Us</h2>
+<p>Become part of our helping hands. Your time and skills can make a real difference.</p>
 
-    <form action="https://formsubmit.co/salminmansur14@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="New Global Helping Hands Volunteer Registration">
-        <input type="hidden" name="_captcha" value="true">
+<form action="https://formsubmit.co/salminmansur14@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New Volunteer Registration">
 
-        <label for="volunteer-name">Full Name</label>
-        <input type="text" id="volunteer-name" name="Full Name" placeholder="Enter your full name" required>
+<label>Full Name</label>
+<input type="text" name="name" required>
 
-        <label for="volunteer-email">Email Address</label>
-        <input type="email" id="volunteer-email" name="Email" placeholder="Enter your email address" required>
+<label>Email Address</label>
+<input type="email" name="email" required>
 
-        <label for="volunteer-interest">How would you like to help?</label>
-        <select id="volunteer-interest" name="Volunteer Interest" required>
-            <option value="">Choose an area</option>
-            <option>Community Support</option>
-            <option>Supporting Children</option>
-            <option>Fundraising</option>
-            <option>Organising Activities</option>
-            <option>Other</option>
-        </select>
+<label>Phone Number</label>
+<input type="tel" name="phone">
 
-        <label for="volunteer-message">Tell us about yourself</label>
-        <textarea id="volunteer-message" name="Message" rows="5" placeholder="Write your message"></textarea>
+<label>Area of Interest</label>
+<select name="interest" required>
+<option value="">Choose an area</option>
+<option>Healthcare</option>
+<option>Education</option>
+<option>Food Support</option>
+<option>Community Work</option>
+<option>Emergency Relief</option>
+</select>
 
-        <button type="submit">Submit Registration</button>
-    </form>
+<label>Why I Want to Volunteer</label>
+<textarea name="message" rows="4"></textarea>
+
+<button type="submit">Register as Volunteer</button>
+</form>
 </section>
 
-<section class="faq">
-    <h2 class="section-title">Frequently Asked Questions</h2>
-
-    <div class="faq-item">
-        <h3>How can I support Global Helping Hands?</h3>
-        <p>You can support our mission through donations, volunteering and sharing our work with others.</p>
-    </div>
-
-    <div class="faq-item">
-        <h3>Can I become a volunteer?</h3>
-        <p>Yes. Complete the volunteer registration form and our team can contact you.</p>
-    </div>
-
-    <div class="faq-item">
-        <h3>Can people outside Kenya contribute?</h3>
-        <p>Yes. International supporters can contact us for information about contribution arrangements.</p>
-    </div>
-
-    <div class="faq-item">
-        <h3>How can I contact the organisation?</h3>
-        <p>You can reach us using the email address provided below.</p>
-    </div>
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Email: salminmansur14@gmail.com</p>
+<p>We welcome your questions, support and partnership.</p>
+<a class="button" href="mailto:salminmansur14@gmail.com">Send Us an Email</a>
 </section>
-
-<section class="contact" id="contact">
-    <h2 class="section-title">Contact Us</h2>
-    <p>Interested in volunteering, donating or partnering with us? We would love to hear from you.</p>
-    <p>
-        <strong>Email:</strong>
-        <a href="mailto:salminmansur14@gmail.com">salminmansur14@gmail.com</a>
-    </p>
-</section>
-
-</main>
 
 <footer>
-    <h2>Global Helping Hands</h2>
-    <p>Together, We Can Change Lives.</p>
-    <p>
-        <a href="#home">Home</a> |
-        <a href="#about">About</a> |
-        <a href="#donate">Donate</a> |
-        <a href="#volunteer">Volunteer</a> |
-        <a href="#contact">Contact</a>
-    </p>
-    <p>&copy; <span id="year"></span> Global Helping Hands. All rights reserved.</p>
+<p>© 2026 Global Helping Hands. All rights reserved.</p>
+<p>Together, We Change Lives.</p>
 </footer>
 
-<script>
-document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-<script>
-document.getElementById("year").textContent =
-new Date().getFullYear();
-</script>
-
-<link rel="manifest" href="./manifest.json">
-<meta name="theme-color" content="#0b6b45">
-
-<script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./service-worker.js");
-  });
-}
-</script>
-
-</body>
-</html>
 </body>
 </html>
